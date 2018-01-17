@@ -1,0 +1,17 @@
+# General Commands
+* **!accountage**	= `Shows the age of your account`
+* **!chatstats**	= `Shows your chat statistics`
+* **!commands**	= `Shows all commands`
+* **!followage**	= `Shows how long you have been following me for`
+* **!playlist**	= `Shows various playlists`
+* **!tip**	= `Use this command for tipping me!`
+* **!top points/alltime/online/offline**	= `Shows the leaderboard`
+* **!uptime**	= `Shows how long I have been streaming for`
+* **!watchtime**	= `Shows how long you have been watching for`
+## On-Screen Reactions
+* **!doome** = `Doomfist Ability E`
+* **!doomshift** = `Doomfist Ability Shift`
+* **!doomult** = `Doomfist Ultimate`
+* **!dvacall** = `D.Va Mecha Call`
+* **!genjicheer** = `Genji Cheers`
+* **!genjiwow** = `Genji Wow!`
