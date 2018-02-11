@@ -9,6 +9,7 @@
 * **!top points/alltime/online/offline**	= `Shows the leaderboard`
 * **!uptime**	= `Shows how long I have been streaming for`
 * **!watchtime**	= `Shows how long you have been watching for`
+* **!truth**            = `Shows the truth & philosophy of my channel`
 ***
 
 ## On-Screen Reactions
