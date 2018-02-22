@@ -1,5 +1,5 @@
 # General Commands
-* **!shurikens** = `Shows how many shurikens you have | A Shuriken is the currency of my channel`
+* **!shurikens** = `Shows your rank & how many shurikens you have | A Shuriken is the currency of my channel`
 * **!accountage**	= `Shows the age of your account`
 * **!chatstats**	= `Shows your chat statistics`
 * **!commands**	= `Shows all commands`
