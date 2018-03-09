@@ -10,6 +10,7 @@
 * **!uptime**	= `Shows how long I have been streaming for`
 * **!watchtime**	= `Shows how long you have been watching for`
 * **!truth**            = `Shows the truth & philosophy of my channel`
+* **!songrequest** = `Use it with either YouTube or Spotify song link to queue a song of your choice`
 ***
 
 ## On-Screen Reactions
