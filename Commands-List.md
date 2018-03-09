@@ -25,3 +25,7 @@
 * **!sax** = `Epic saxaphone!` _Cost: 50000 Shurikens_
 ***
 
+## Minigames
+* **!heist** = `use like !heist 30 to enter a heist to earn Shurikens`
+***
+
