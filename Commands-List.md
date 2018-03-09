@@ -22,6 +22,6 @@
 ***
 
 ## Sound Effects to use
-* **!sax** = `Epic saxaphone!` _Cost: 20 Shurikens_
+* **!sax** = `Epic saxaphone!` _Cost: 50000 Shurikens_
 ***
 
