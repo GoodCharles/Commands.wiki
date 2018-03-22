@@ -1,16 +1,14 @@
 # General Commands
 * **!shurikens** = `Shows your rank & how many shurikens you have | A Shuriken is the currency of my channel`
-* **!accountage**	= `Shows the age of your account`
 * **!chatstats**	= `Shows your chat statistics`
 * **!commands**	= `Shows all commands`
+* **!accountage**	= `Shows the age of your account`
 * **!followage**	= `Shows how long you have been following me for`
 * **!playlist**	= `Shows various playlists`
-* **!tip**	= `Use this command for tipping me!`
-* **!top points/alltime/online/offline**	= `Shows the leaderboard`
 * **!uptime**	= `Shows how long I have been streaming for`
-* **!watchtime**	= `Shows how long you have been watching for`
 * **!truth**            = `Shows the truth & philosophy of my channel`
 * **!songrequest** = `Use it with either YouTube or Spotify song link to queue a song of your choice`
+* **!ranks** = `Shows the ranks and their requirement`
 ***
 
 ## On-Screen Reactions
@@ -28,5 +26,8 @@
 
 ## Minigames
 * **!heist** = `use like !heist 30 to enter a heist to earn Shurikens`
+* **!duel** = `use like !duel <TargetName> to duel someone` _Cost: 30 Shurikens_
+* **!ffa** = `use like !ffa enter the Arena` _Cost: 50 Shurikens_
+* **!boss** = `use like !boss to start gathering a group. Will only start if there are 2 people and up to 5. Members increases your chances at winning` _Cost: 250 Shurikens. If the boss is defeated, epic loot awaits you_
 ***
 
