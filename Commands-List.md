@@ -31,6 +31,6 @@
 * **!ffa** = `use like !ffa enter the Arena` _Cost: 50 Shurikens_
 * **!boss** = `use like !boss to start gathering a group. Will only start if there are 2 people and up to 5. Members increases your chances at winning` _Cost: 250 Shurikens. If the boss is defeated, epic loot awaits you_
 * **!goal** = `use to check the current goal progression`
-* **!goal <num>** = `use to pay Shurikens to reach the goal with all other viewers`
+* **!goal (number)** = `use like "!goal 100" to pay Shurikens to reach the goal with all other viewers`
 ***
 
