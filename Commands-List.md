@@ -1,6 +1,7 @@
 # General Commands
 * **!shurikens** = `Shows your rank & how many shurikens you have | A Shuriken is the currency of my channel`
 * **!chatstats**	= `Shows your chat statistics`
+* **!time** = `Shows the current time for GoodCharles`
 * **!commands**	= `Shows all commands`
 * **!accountage**	= `Shows the age of your account`
 * **!followage**	= `Shows how long you have been following me for`
@@ -29,5 +30,7 @@
 * **!duel** = `use like !duel <TargetName> to duel someone` _Cost: 30 Shurikens_
 * **!ffa** = `use like !ffa enter the Arena` _Cost: 50 Shurikens_
 * **!boss** = `use like !boss to start gathering a group. Will only start if there are 2 people and up to 5. Members increases your chances at winning` _Cost: 250 Shurikens. If the boss is defeated, epic loot awaits you_
+* **!goal** = `use to check the current goal progression`
+* **!goal <num>** = `use to pay Shurikens to reach the goal with all other viewers`
 ***
 
