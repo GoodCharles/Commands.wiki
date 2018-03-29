@@ -10,6 +10,7 @@
 * **!truth**            = `Shows the truth & philosophy of my channel`
 * **!songrequest** = `Use it with either YouTube or Spotify song link to queue a song of your choice`
 * **!ranks** = `Shows the ranks and their requirement`
+* **!discord** = `Shows the Discord link to our server`
 ***
 
 ## On-Screen Reactions
