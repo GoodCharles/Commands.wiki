@@ -16,6 +16,11 @@
 * **!give** = `Use it like "!give GoodCharles 100" to give anyone desired amount of Shurikens`
 ***
 
+## Chat Messages
+* **!mercy** = `Shows Mercy on Twitch Chat!`
+* **!motivate** = `Athena_AI motivates you in Twitch Chat!`
+***
+
 ## On-Screen Reactions
 * **!doome** = `Doomfist Ability E`
 * **!doomshift** = `Doomfist Ability Shift`
