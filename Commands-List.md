@@ -3,25 +3,21 @@
 * **!chatstats**	= `Shows your chat statistics`
 * **!time** = `Shows the current time for GoodCharles`
 * **!commands**	= `Shows all commands`
-* **!multistream** = `Shows who I am streaming with`
 * **!accountage**	= `Shows the age of your account`
 * **!followage**	= `Shows how long you have been following me for`
 * **!playlist**	= `Shows various playlists`
 * **!uptime**	= `Shows how long I have been streaming for`
-* **!truth**            = `Shows the truth & philosophy of my channel`
 * **!songrequest** = `If enabled,use it with either YouTube or Spotify song link to queue a song of your choice`
 * **!ranks** = `Shows the ranks and their requirement`
 * **!discord** = `Shows the Discord link to our server`
 * **!youtube** = `Shows my Youtube Channel`
-* **!give** = `Use it like "!give GoodCharles 100" to give anyone desired amount of Shurikens`
 ***
 
 ## Chat Messages
 * **!mercy** = `Shows Mercy on Twitch Chat!`
-* **!motivate** = `Athena_AI motivates you in Twitch Chat!`
 ***
 
-## On-Screen Reactions
+## On-Screen Reactions ((NOT WORKING ATM))
 * **!doome** = `Doomfist Ability E`
 * **!doomshift** = `Doomfist Ability Shift`
 * **!doomult** = `Doomfist Ultimate`
@@ -31,15 +27,15 @@
 ***
 
 ## Game-Specific Commands
-* **!wins** = `Shows total wins for Fortnite`
+* **!wins** = `Shows total wins for Fortnite ((NOT WORKING ATM))`
 * **!sr** = `Shows current season's SR for Overwatch`
 * **
 
-## Sound Effects to use
+## Sound Effects to use ((NOT WORKING ATM))
 * **!sax** = `Epic saxaphone!` _Cost: 50000 Shurikens_
 ***
 
-## Minigames
+## Minigames ((NOT WORKING ATM))
 * **!heist** = `use like !heist 30 to enter a heist to earn Shurikens`
 * **!duel** = `use like !duel <TargetName> to duel someone` _Cost: 25000 Shurikens_
 * **!ffa** = `use like !ffa enter the Arena` _Cost: 10000 Shurikens_
